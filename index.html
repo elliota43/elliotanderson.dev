@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elliot Anderson – Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="container nav-container">
+        <div class="logo">Elliot<span>Anderson</span></div>
+        <nav>
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-inner">
+            <div>
+                <p class="eyebrow">Developer • Researcher • Builder</p>
+                <h1>Hi, I’m Elliot. I build fast web frameworks and backend systems.</h1>
+                <p class="hero-text">
+                    I like taking things apart – PHP frameworks, routing layers, and HTTP servers –
+                    then rebuilding them from the ground up so they’re faster, cleaner,
+                    and easier to understand.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn primary">View Projects</a>
+                    <a href="#contact" class="btn ghost">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Projects</h2>
+            <p class="section-intro">A few things I’ve been building recently.</p>
+
+            <div class="grid">
+                <!-- Project 1: BareMetalPHP -->
+                <article class="card">
+                    <h3>BareMetalPHP</h3>
+                    <p class="tagline">A lightweight Laravel-style PHP framework focused on performance and clarity.</p>
+                    <ul class="meta">
+                        <li>PHP 8.x</li>
+                        <li>Composer</li>
+                        <li>Custom CLI</li>
+                    </ul>
+                    <p>
+                        BareMetalPHP is a from-scratch exploration of how modern PHP frameworks work:
+                        routing, dependency injection, console commands, migrations, and a minimal view layer –
+                        all with an emphasis on understanding the internals instead of hiding them.
+                    </p>
+                    <div class="links">
+                        <a href="https://github.com/baremetalphp/framework" target="_blank" rel="noreferrer">
+                            View on GitHub →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2: Go Web Server -->
+                <article class="card">
+                    <h3>High-Performance Go Web Server</h3>
+                    <p class="tagline">A custom HTTP server written in Go with zero external frameworks and microsecond-level routing.</p>
+                    <ul class="meta">
+                        <li>Go</li>
+                        <li>net/http</li>
+                        <li>Benchmarking</li>
+                    </ul>
+                    <p>
+                        A minimal, bare-metal Go HTTP server designed to understand how routing,
+                        request parsing, connection handling, and concurrency behave under real load.
+                        Benchmarked against Laravel, Symfony, and FrankenPHP, the server delivers
+                        significantly higher throughput on simple routes while using only Go’s standard library.
+                    </p>
+                    <div class="links">
+                        <a href="https://github.com/elliota43/go-webserver" target="_blank" rel="noreferrer">
+                            View on GitHub →
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section-alt">
+        <div class="container about-grid">
+            <div>
+                <h2>About</h2>
+                <p>
+                    I’m a self-taught developer (though I am currently back in school to finish my CS degree), who likes understanding systems from the metal up.
+                </p>
+                <p>
+                    Recently I’ve been:
+                </p>
+                <ul class="bullets">
+                    <li>Building <strong>BareMetalPHP</strong>, a small but fast PHP framework.</li>
+                    <li>Writing a <strong>custom Go HTTP server</strong> to benchmark low-level routing performance.</li>
+                    <li>Experimenting with <strong>asynchronous PHP</strong> and zero-overhead abstractions.</li>
+                </ul>
+                <p>
+                    I care about clean architecture, honest reasoning, and tools that help people actually
+                    understand what’s happening under the hood instead of hiding the details behind magic.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact</h2>
+            <p class="section-intro">
+                Want to talk about a project or collaboration?
+            </p>
+            <div class="contact-grid">
+                <div>
+                    <h3>Reach out</h3>
+                    <ul class="contact-list">
+                        <li><span>Email:</span> <a href="mailto:contact@elliotandersondev.com">contact@elliotandersondev.com</a></li>
+                        <li><span>GitHub:</span> <a href="https://github.com/elliota43" target="_blank" rel="noreferrer">github.com/elliota43</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>© <span id="year"></span> Elliot Anderson. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
